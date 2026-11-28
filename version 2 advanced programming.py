@@ -207,6 +207,9 @@ class Game:
         score_label = self.font_medium.render(f"Score: {self.score}", True, TEXT_COLOR)
         self.screen.blit(score_label, (15, 15))
 
+        title_label = self.font_medium.render("Ball Shooter 2026", True, TEXT_COLOR)
+        self.screen.blit(title_label, (SCREEN_W / 2 - title_label.get_width() / 2, 15))
+
         if self.game_won:
             overlay = pygame.Surface((SCREEN_W, SCREEN_H))
             overlay.set_alpha(160)
